@@ -1,0 +1,690 @@
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  accanti.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling accanti.pas
+jitter_hdr.pas(26,2) Note: Local variable "j2" not used
+jitter_hdr.pas(34,2) Note: Local variable "j3" not used
+jitter_hdr.pas(43,2) Note: Local variable "j4" not used
+jitter_hdr.pas(67,2) Note: Local variable "j15" not used
+jitter_hdr.pas(88,2) Note: Local variable "j24" not used
+jitter_hdr.pas(118,2) Note: Local variable "j66" not used
+Assembling accanti
+Linking accanti.exe
+363 lines compiled, 0.5 sec
+6 note(s) issued
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  accnot.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling accnot.pas
+Assembling accnot
+Linking accnot.exe
+144 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  accpersp.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling accpersp.pas
+jitter_hdr.pas(26,2) Note: Local variable "j2" not used
+jitter_hdr.pas(34,2) Note: Local variable "j3" not used
+jitter_hdr.pas(43,2) Note: Local variable "j4" not used
+jitter_hdr.pas(67,2) Note: Local variable "j15" not used
+jitter_hdr.pas(88,2) Note: Local variable "j24" not used
+jitter_hdr.pas(118,2) Note: Local variable "j66" not used
+Assembling accpersp
+Linking accpersp.exe
+429 lines compiled, 0.6 sec
+6 note(s) issued
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  accum.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling accum.pas
+accum.pas(91,2) Note: Local variable "jitter3" not used
+accum.pas(97,2) Note: Local variable "jitter11" not used
+accum.pas(117,2) Note: Local variable "jitter29" not used
+accum.pas(135,2) Note: Local variable "jitter90" not used
+Assembling accum
+Linking accum.exe
+239 lines compiled, 0.5 sec
+4 note(s) issued
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  aim.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling aim.pas
+Assembling aim
+Linking aim.exe
+117 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  alpha.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling alpha.pas
+Assembling alpha
+Linking alpha.exe
+104 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  alpha3d.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling alpha3d.pas
+Assembling alpha3d
+Linking alpha3d.exe
+134 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  anti.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling anti.pas
+Assembling anti
+Linking anti.exe
+112 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  antiindx.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling antiindx.pas
+Assembling antiindx
+Linking antiindx.exe
+117 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  antipidx.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling antipidx.pas
+Assembling antipidx
+Linking antipidx.exe
+119 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  antipoly.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling antipoly.pas
+Assembling antipoly
+Linking antipoly.exe
+154 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  antipt.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling antipt.pas
+Assembling antipt
+Linking antipt.exe
+107 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  bezcurve.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling bezcurve.pas
+Assembling bezcurve
+Linking bezcurve.exe
+103 lines compiled, 0.6 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  bezmesh.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling bezmesh.pas
+Assembling bezmesh
+Linking bezmesh.exe
+127 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  bezsurf.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling bezsurf.pas
+Assembling bezsurf
+Linking bezsurf.exe
+117 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  checker.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling checker.pas
+Assembling checker
+Linking checker.exe
+131 lines compiled, 0.6 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  checker2.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling checker2.pas
+Assembling checker2
+Linking checker2.exe
+132 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  chess.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling chess.pas
+chess.pas(58,11) Note: Local variable "r" not used
+Assembling chess
+Linking chess.exe
+135 lines compiled, 0.6 sec
+1 note(s) issued
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  clip.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling clip.pas
+Assembling clip
+Linking clip.exe
+99 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  colormat.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling colormat.pas
+Assembling colormat
+Linking colormat.exe
+135 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  cone.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling cone.pas
+Assembling cone
+Linking cone.exe
+125 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  cube.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling cube.pas
+Assembling cube
+Linking cube.exe
+91 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  curve.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling curve.pas
+Assembling curve
+Linking curve.exe
+110 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  depthcue.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling depthcue.pas
+Assembling depthcue
+Linking depthcue.exe
+102 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  disk.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling disk.pas
+Assembling disk
+Linking disk.exe
+122 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  dof.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling dof.pas
+dof.pas(135,5) Note: Local variable "specular" is assigned but never used
+jitter_hdr.pas(26,2) Note: Local variable "j2" not used
+jitter_hdr.pas(34,2) Note: Local variable "j3" not used
+jitter_hdr.pas(43,2) Note: Local variable "j4" not used
+jitter_hdr.pas(67,2) Note: Local variable "j15" not used
+jitter_hdr.pas(88,2) Note: Local variable "j24" not used
+jitter_hdr.pas(118,2) Note: Local variable "j66" not used
+Assembling dof
+Linking dof.exe
+436 lines compiled, 0.5 sec
+7 note(s) issued
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  dofnot.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling dofnot.pas
+dofnot.pas(53,5) Note: Local variable "specular" is assigned but never used
+Assembling dofnot
+Linking dofnot.exe
+155 lines compiled, 0.5 sec
+1 note(s) issued
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  double.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling double.pas
+Assembling double
+Linking double.exe
+86 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  drawf.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling drawf.pas
+Assembling drawf
+Linking drawf.exe
+93 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  feedback.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling feedback.pas
+Assembling feedback
+Linking feedback.exe
+172 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  fog.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling fog.pas
+Assembling fog
+Linking fog.exe
+171 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  fogindex.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling fogindex.pas
+Assembling fogindex
+Linking fogindex.exe
+137 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  font.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling font.pas
+Assembling font
+Linking font.exe
+233 lines compiled, 0.6 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  jitter_hdr.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling jitter_hdr.pas
+jitter_hdr.pas(18,9) Error: Identifier not found "GLfloat"
+jitter_hdr.pas(18,16) Error: Error in type definition
+jitter_hdr.pas(29,21) Error: Illegal order of record elements
+jitter_hdr.pas(30,2) Fatal: Syntax error, "identifier" expected but ";" found
+Fatal: Compilation aborted
+Error: C:\PP\BIN\OS2\ppc386.exe returned an error exitcode
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  light.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling light.pas
+Assembling light
+Linking light.exe
+105 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  linelist.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling linelist.pas
+Assembling linelist
+Linking linelist.exe
+115 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  lines.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling lines.pas
+Assembling lines
+Linking lines.exe
+127 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  list.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling list.pas
+Assembling list
+Linking list.exe
+113 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  list2.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling list2.pas
+Assembling list2
+Linking list2.exe
+122 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  maplight.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling maplight.pas
+Assembling maplight
+Linking maplight.exe
+119 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  material.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling material.pas
+material.pas(56,5) Note: Local variable "specular" is assigned but never used
+Assembling material
+Linking material.exe
+295 lines compiled, 0.5 sec
+1 note(s) issued
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  mipmap.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling mipmap.pas
+Assembling mipmap
+Linking mipmap.exe
+175 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  model.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling model.pas
+Assembling model
+Linking model.exe
+122 lines compiled, 0.6 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  mvlight.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling mvlight.pas
+Assembling mvlight
+Linking mvlight.exe
+131 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  nurbs.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling nurbs.pas
+Assembling nurbs
+Linking nurbs.exe
+179 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  pickdpth.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling pickdpth.pas
+pickdpth.pas(97,8) Note: Local variable "j" not used
+pickdpth.pas(98,5) Note: Local variable "names" not used
+pickdpth.pas(99,5) Note: Local variable "ptr" is assigned but never used
+pickdpth.pas(140,18) Warning: range check error while evaluating constants (-1 must be between 0 and 4294967295)
+Assembling pickdpth
+Linking pickdpth.exe
+188 lines compiled, 0.5 sec
+1 warning(s) issued
+3 note(s) issued
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  pickline.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling pickline.pas
+pickline.pas(80,5) Note: Local variable "hits" is assigned but never used
+Assembling pickline
+Linking pickline.exe
+148 lines compiled, 0.6 sec
+1 note(s) issued
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  picksqr.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling picksqr.pas
+picksqr.pas(98,8) Note: Local variable "j" not used
+picksqr.pas(99,5) Note: Local variable "ii" not used
+picksqr.pas(99,9) Note: Local variable "jj" not used
+picksqr.pas(99,13) Note: Local variable "names" not used
+picksqr.pas(100,5) Note: Local variable "ptr" is assigned but never used
+Assembling picksqr
+Linking picksqr.exe
+200 lines compiled, 0.5 sec
+5 note(s) issued
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  plane.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling plane.pas
+Assembling plane
+Linking plane.exe
+160 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  planet.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling planet.pas
+Assembling planet
+Linking planet.exe
+123 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  planetup.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling planetup.pas
+Assembling planetup
+Linking planetup.exe
+127 lines compiled, 0.6 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  polys.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling polys.pas
+Assembling polys
+Linking polys.exe
+113 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  robot.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling robot.pas
+Assembling robot
+Linking robot.exe
+133 lines compiled, 0.6 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  scene.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling scene.pas
+Assembling scene
+Linking scene.exe
+127 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  scnbamb.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling scnbamb.pas
+Assembling scnbamb
+Linking scnbamb.exe
+126 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  scnflat.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling scnflat.pas
+Assembling scnflat
+Linking scnflat.exe
+126 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  scnlight.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling scnlight.pas
+Assembling scnlight
+Linking scnlight.exe
+127 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  select.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling select.pas
+select.pas(128,8) Note: Local variable "j" not used
+select.pas(129,5) Note: Local variable "names" not used
+select.pas(130,5) Note: Local variable "ptr" not used
+select.pas(161,5) Note: Local variable "viewport" not used
+Assembling select
+Linking select.exe
+219 lines compiled, 0.5 sec
+4 note(s) issued
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  simple.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling simple.pas
+Assembling simple
+Linking simple.exe
+90 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  smooth.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling smooth.pas
+Assembling smooth
+Linking smooth.exe
+98 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  sphere.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling sphere.pas
+Assembling sphere
+Linking sphere.exe
+87 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  stencil.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling stencil.pas
+Assembling stencil
+Linking stencil.exe
+163 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  stroke.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling stroke.pas
+Assembling stroke
+Linking stroke.exe
+216 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  surface.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling surface.pas
+Assembling surface
+Linking surface.exe
+154 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  tea.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling tea.pas
+tea.pas(79,5) Note: Local variable "two_side_on" is assigned but never used
+tea.pas(80,5) Note: Local variable "two_side_off" is assigned but never used
+Assembling tea
+Linking tea.exe
+146 lines compiled, 0.5 sec
+2 note(s) issued
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  teaamb.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling teaamb.pas
+Assembling teaamb
+Linking teaamb.exe
+138 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  teapots.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling teapots.pas
+teapots.pas(55,5) Note: Local variable "specular" is assigned but never used
+Assembling teapots
+Linking teapots.exe
+191 lines compiled, 0.5 sec
+1 note(s) issued
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  texgen.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling texgen.pas
+Assembling texgen
+Linking texgen.exe
+132 lines compiled, 0.5 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  texsurf.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling texsurf.pas
+Assembling texsurf
+Linking texsurf.exe
+143 lines compiled, 0.6 sec
+
+[Z:\tmp\os2wip\libaux\prog]fpc -Fu..\unit  trim.pas 
+Free Pascal Compiler version 3.2.4-rc2 [2026/09/01] for i386
+Copyright (c) 1993-2026 by Florian Klaempfl and others
+Target OS: OS/2
+Compiling trim.pas
+Assembling trim
+Linking trim.exe
+176 lines compiled, 0.5 sec
