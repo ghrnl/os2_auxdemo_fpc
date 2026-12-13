@@ -12,8 +12,6 @@
 ## How to compile:
 - see script prog\MALL.CMD  
 
-One program does not compile.
-
 ## How to run:
 - see script prog\XALL.CMD  
 
@@ -25,6 +23,8 @@ Four programs don't run:
 
 Note that the originals of these don't run either.
 
+Typically changing AUX_INDEX into AUX_RGB will remedy this but windows will show up in greyscales. Porting these to GLUT (i.e. bypassing the LIBAUX DLL) gives this error under linux:  
+> freeglut (./fi):  ERROR:  Internal error <FBConfig with necessary capabilities not found> in function fgOpenWindow  
 
 ## Motivation for this project
 Write a Pascal interface for libaux.dll
