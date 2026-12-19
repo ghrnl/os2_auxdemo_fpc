@@ -27,7 +27,7 @@ dof.exe
 dofnot.exe
 double.exe
 drawf.exe
-feedback.exe
+feedback.exe>feedback.log
 fog.exe
 REM fogindex.exe
 font.exe
@@ -42,9 +42,9 @@ mipmap.exe
 model.exe
 mvlight.exe
 nurbs.exe
-pickdpth.exe
+pickdpth.exe>pickdpth.log
 pickline.exe
-picksqr.exe
+picksqr.exe>picksqr.log
 plane.exe
 planet.exe
 planetup.exe
@@ -54,7 +54,7 @@ scene.exe
 scnbamb.exe
 scnflat.exe
 scnlight.exe
-select.exe
+select.exe>select.log
 simple.exe
 smooth.exe
 sphere.exe
