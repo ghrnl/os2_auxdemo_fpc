@@ -98,5 +98,3 @@ begin
     auxReshapeFunc (@myReshape);
     auxMainLoop(@display);
 end.
-
-
