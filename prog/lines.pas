@@ -56,7 +56,8 @@ begin
     glEnd();
 end;
 
-procedure myinit ; begin
+procedure myinit;
+begin
     {  background to be cleared to black	}
     glClearColor (0.0, 0.0, 0.0, 0.0);
     glShadeModel (GL_FLAT);
