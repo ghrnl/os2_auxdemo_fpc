@@ -84,18 +84,15 @@ end;
 
 {  Write contents of one vertex to stdout.	}
 procedure print3DcolorVertex (size: GLint; 
-	var count: GLint;  var buffer: GLfloat);
-
+	var count: GLint;  var buffer: array of GLfloat);
 var
     i: integer;
 begin
-
-    {printf ("  ");}
     for i := 0 to 7-1 do begin
-	{printf ("%4.2f ", buffer[size-(*count)]);
-	*count = *count - 1;}
+	write('  ', buffer[size-count]:4:2);
+	count := count - 1;
     end;
-    {printf ("\n");}
+    writeln;
 end;
 
 {  Write contents of entire buffer.  (Parse tokens!)	}
@@ -111,21 +108,21 @@ begin
 	token := buffer[size-count];
 	dec(count);
 	if (token = GL_PASS_THROUGH_TOKEN) then begin
-	    {printf ("GL_PASS_THROUGH_TOKEN\n");
-	    printf ("  %4.2f\n", buffer[size-count]);}
+	    writeln ('GL_PASS_THROUGH_TOKEN');
+	    writeln ('  ', buffer[size-count]:4:2);
 	    dec(count);
 	end
 	else if (token = GL_POINT_TOKEN) then begin
-	    {printf ("GL_POINT_TOKEN\n");}
+	    writeln ('GL_POINT_TOKEN');
 	    print3DcolorVertex (size, count, buffer[0]);
 	end
 	else if (token = GL_LINE_TOKEN) then begin
-	    {printf ("GL_LINE_TOKEN\n");}
+	    writeln ('GL_LINE_TOKEN');
 	    print3DcolorVertex (size, count, buffer[0]);
 	    print3DcolorVertex (size, count, buffer[0]);
 	end
 	else if (token = GL_LINE_RESET_TOKEN) then begin
-	    {printf ("GL_LINE_RESET_TOKEN\n");}
+	    writeln ('GL_LINE_RESET_TOKEN');
 	    print3DcolorVertex (size, count, buffer[0]);
 	    print3DcolorVertex (size, count, buffer[0]);
 	end;
@@ -148,7 +145,7 @@ begin
     drawGeometry (GL_RENDER);
 
     glFeedbackBuffer (1024, GL_3D_COLOR, feedBuffer);
-    ; glRenderMode (GL_FEEDBACK);
+    glRenderMode (GL_FEEDBACK);
     drawGeometry (GL_FEEDBACK);
 
     size := glRenderMode (GL_RENDER);

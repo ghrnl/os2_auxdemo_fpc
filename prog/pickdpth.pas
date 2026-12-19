@@ -92,7 +92,6 @@ end;
  *  selection array.
  }
 procedure processHits (hits: GLint; buffer: array of GLuint);
-
 var
     i, j: word;
     names: GLuint;
@@ -100,18 +99,22 @@ var
 
 begin
 
-    {printf ("hits = %d\n", hits);}
+    writeln('hits = ', hits);
     ptr := @buffer;
     for i := 0 to hits-1 do begin	{  for each hit  }
-	{names = *ptr;
-	printf (" number of names for hit = %d\n", names); ptr++;
-	printf ("  z1 is %u;", *ptr); ptr++;
-	printf (" z2 is %u\n", *ptr); ptr++;
-	printf ("   the name is ");
-	for (j = 0; j < names; j++) begin}	{  for each name }
-	    {printf ("%d ", *ptr); ptr++;
+	names := ptr^;
+	writeln (' number of names for hit = ', names);
+	ptr:=ptr+1;
+	write   ('  z1 is ', ptr^);
+	ptr:=ptr+1;
+	writeln ('  z2 is ', ptr^);
+	ptr:=ptr+1;
+	writeln ('   the name is ');
+	for j := 0 to names-1 do begin	{ for each name }
+	    write (' ', ptr^);
+	    ptr:=ptr+1;
 	end;
-	printf ("\n");}
+	writeln;
     end;
 end;
 
@@ -137,7 +140,7 @@ begin
     {(void)} glRenderMode (GL_SELECT);
 
     glInitNames();
-    glPushName(-1);
+    glPushName(cardinal(-1));
 
     glMatrixMode (GL_PROJECTION);
     glPushMatrix ();

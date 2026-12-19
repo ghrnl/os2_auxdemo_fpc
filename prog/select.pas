@@ -131,18 +131,21 @@ var
 
 begin
 
-    {printf ("hits = %d\n", hits);
-    ptr := (GLuint *) buffer;}
-    for i := 0 to hits -1 do begin	{  for each hit  }
-	{names := *ptr;
-	printf (" number of names for hit = %d\n", names); ptr++;
-	printf ("  z1 is %u;", *ptr); ptr++;
-	printf (" z2 is %u\n", *ptr); ptr++;
-	printf ("   the name is ");
-	for (j = 0; j < names; j++) begin}	{  for each name }
-	    {printf ("%d ", *ptr); ptr++;
+    writeln('hits = ', hits);
+    ptr := @buffer;
+    for i := 0 to hits-1 do begin	{  for each hit  }
+	names := ptr^;
+	writeln (' number of names for hit = ', names);
+	ptr:=ptr+1;
+	write   ('  z1 is ', ptr^);
+	ptr:=ptr+1;
+	writeln ('  z2 is ', ptr^);
+	ptr:=ptr+1;
+	for j := 0 to names-1 do begin	{ for each name }
+	    write (' ', ptr^);
+	    ptr:=ptr+1;
 	end;
-	printf ("\n");}
+	writeln;
     end;
 end;
 
@@ -163,10 +166,10 @@ var
 begin
 
     glSelectBuffer (BUFSIZE, selectBuf);
-    ; glRenderMode (GL_SELECT);
+    glRenderMode (GL_SELECT);
 
     glInitNames();
-    glPushName({-1} 4294967295 );
+    glPushName(cardinal(-1));
 
     glPushMatrix ();
     glMatrixMode (GL_PROJECTION);

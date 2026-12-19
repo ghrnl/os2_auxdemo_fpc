@@ -101,24 +101,27 @@ var
 
 begin
 
-    {printf ("hits = %d\n", hits);}
+    writeln('hits = ', hits);
     ptr := @buffer;
     for i := 0 to hits-1 do begin	{  for each hit  }
-	{names := *ptr;
-	printf (" number of names for this hit = %d\n", names);	ptr++;
-	printf ("  z1 is %u;", *ptr); ptr++;
-	printf (" z2 is %u\n", *ptr); ptr++;
-	printf ("   names are ");
-	for (j = 0; j < names; j++) begin}	{  for each name }
-	    {printf ("%d ", *ptr);
-	    if (j == 0)}	{  set row and column  }
-		{ii = *ptr;
-	    else if (j == 1)
-		jj = *ptr;
-	    ptr++;
+	names := ptr^;
+	writeln (' number of names for this hit = ', names);
+	ptr:=ptr+1;
+	write   ('  z1 is ', ptr^);
+	ptr:=ptr+1;
+	writeln ('  z2 is ', ptr^);
+	ptr:=ptr+1;
+	writeln ('   names are ');
+	for j := 0 to names-1 do begin	{ for each name }
+	    write (' ', ptr^);
+	    if (j = 0) then	{  set row and column  }
+		ii := ptr^
+	    else if (j = 1) then
+		jj := ptr^;
+	    ptr:=ptr+1;
 	end;
-	printf ("\n");
-	board[ii][jj] = (board[ii][jj] + 1) % 3;}
+	writeln;
+	board[ii][jj] := (board[ii][jj] + 1) mod 3;
     end;
 end;
 
@@ -143,16 +146,15 @@ var
     x, y: integer;
 
 begin
-
     x := event^.data[AUX_MOUSEX];
     y := event^.data[AUX_MOUSEY];
     glGetIntegerv (GL_VIEWPORT, viewport);
 
     glSelectBuffer (BUFSIZE, selectBuf);
-    ; glRenderMode (GL_SELECT);
+    glRenderMode (GL_SELECT);
 
     glInitNames();
-    glPushName({-1} 4294967295 );
+    glPushName(cardinal(-1));
 
     glMatrixMode (GL_PROJECTION);
     glPushMatrix ();
@@ -169,7 +171,7 @@ begin
 
     hits := glRenderMode (GL_RENDER);
     processHits (hits, selectBuf);
-    display();
+    // display();
 
 end; 
 
