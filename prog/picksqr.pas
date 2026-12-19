@@ -109,9 +109,9 @@ begin
 	ptr:=ptr+1;
 	write   ('  z1 is ', ptr^);
 	ptr:=ptr+1;
-	writeln ('  z2 is ', ptr^);
+	writeln ('; z2 is ', ptr^);
 	ptr:=ptr+1;
-	writeln ('   names are ');
+	write   ('   names are ');
 	for j := 0 to names-1 do begin	{ for each name }
 	    write (' ', ptr^);
 	    if (j = 0) then	{  set row and column  }
