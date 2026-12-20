@@ -1,11 +1,11 @@
 accanti.exe
 accnot.exe
 accpersp.exe
-accum.exe
+accum.exe>accum.log
 aim.exe
 alpha.exe
 alpha3d.exe
-anti.exe
+anti.exe>anti.log
 REM antiindx.exe
 REM antipidx.exe
 antipoly.exe
@@ -28,7 +28,7 @@ dofnot.exe
 double.exe
 drawf.exe
 feedback.exe>feedback.log
-fog.exe
+fog.exe>fog.log
 REM fogindex.exe
 font.exe
 light.exe
@@ -43,7 +43,7 @@ model.exe
 mvlight.exe
 nurbs.exe
 pickdpth.exe>pickdpth.log
-pickline.exe
+pickline.exe>pickline.log
 picksqr.exe>picksqr.log
 plane.exe
 planet.exe
