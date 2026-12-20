@@ -171,7 +171,7 @@ begin
 
     hits := glRenderMode (GL_RENDER);
     processHits (hits, selectBuf);
-    // display();
+    display(); // !!!
 
 end; 
 
