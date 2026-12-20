@@ -91,7 +91,7 @@ begin
     glRenderMode (GL_SELECT);
 
     glInitNames();
-    glPushName({-1} 4294967295 );
+    glPushName(cardinal(-1));
 
     glMatrixMode (GL_PROJECTION);
     glPushMatrix ();
@@ -105,7 +105,7 @@ begin
     glFlush ();
 
     hits := glRenderMode (GL_RENDER);
-    {printf ("hits is %d\n", hits);}
+    writeln ('hits is ', hits);
 end; 
 
 procedure myinit ; 

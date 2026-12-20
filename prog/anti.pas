@@ -56,11 +56,11 @@ var
 begin
 
     glGetFloatv (GL_LINE_WIDTH_GRANULARITY, values);
-    {printf ("GL_LINE_WIDTH_GRANULARITY value is %3.1f\n", values[0]);}
+    writeln('GL_LINE_WIDTH_GRANULARITY value is ', values[0]:3:1);
 
     glGetFloatv (GL_LINE_WIDTH_RANGE, values);
-    {printf ("GL_LINE_WIDTH_RANGE values are %3.1f %3.1f\n", 
-	values[0], values[1]);}
+    writeln('GL_LINE_WIDTH_RANGE values are ', 
+	values[0]:3:1, ' ', values[1]:3:1);
 
     glEnable (GL_LINE_SMOOTH);
     glEnable (GL_BLEND);

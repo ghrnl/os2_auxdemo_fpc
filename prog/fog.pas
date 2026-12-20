@@ -55,17 +55,17 @@ procedure cycleFog (event: PAUX_EVENTREC); cdecl;
 begin
     if (fogMode = GL_EXP) then begin
 	fogMode := GL_EXP2;
-	{printf ("Fog mode is GL_EXP2\n");}
+	writeln ('Fog mode is GL_EXP2');
     end
     else if (fogMode = GL_EXP2) then begin
 	fogMode := GL_LINEAR;
-	{printf ("Fog mode is GL_LINEAR\n");}
+	writeln ('Fog mode is GL_LINEAR');
 	glFogf (GL_FOG_START, 1.0);
 	glFogf (GL_FOG_END, 5.0);
     end
     else if (fogMode = GL_LINEAR) then begin
 	fogMode := GL_EXP;
-	{printf ("Fog mode is GL_EXP\n");}
+	writeln ('Fog mode is GL_EXP');
     end;
     glFogi (GL_FOG_MODE, fogMode);
 end;

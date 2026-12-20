@@ -195,7 +195,7 @@ begin
     glClear(GL_ACCUM_BUFFER_BIT);
     loaddxdy();
     for i := 0 to ACSIZE-1 do begin
-	{printf("Pass %d\n", i);}
+	writeln('Pass ', i);
 	glPushMatrix();
 	glTranslatef(dx[i], dy[i], 0.0);
 	glRotatef(45.0, 1.0, 1.0, 1.0);
@@ -204,9 +204,9 @@ begin
 	glPopMatrix();
 	glAccum(GL_ACCUM, 1.0/(ACSIZE));
     end;
-    {printf("final job\n");}
+    writeln('final job');
     glAccum(GL_RETURN, 1.0);
-    {printf("done\n");}
+    writeln('done');
     glFlush();
 end;
 
