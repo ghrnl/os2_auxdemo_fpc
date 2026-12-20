@@ -26,11 +26,7 @@ Note that the originals of these don't run either.
 Typically changing AUX_INDEX into AUX_RGB will remedy this but windows will show up in greyscales. Porting these to GLUT (i.e. bypassing the LIBAUX DLL) gives this error under linux:  
 > freeglut (./fi):  ERROR:  Internal error <FBConfig with necessary capabilities not found> in function fgOpenWindow  
 
-Four programs need redirection of stdout (after I updated output statements):
-- feedback
-- pickdpth
-- picksqr
-- select  
+Several programs need redirection of stdout (after I updated output statements): see XALL.CMD.
 
 ## Motivation for this project
 Write a Pascal interface for libaux.dll
